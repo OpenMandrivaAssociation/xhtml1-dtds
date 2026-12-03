@@ -2,7 +2,7 @@
 
 Name:           xhtml1-dtds
 Version:        1.0
-Release:        %{date}.1
+Release:        %{date}.2
 Summary:        XHTML 1.0 document type definitions
 
 Group:          Publishing
